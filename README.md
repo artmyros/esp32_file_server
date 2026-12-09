@@ -24,5 +24,5 @@ This project heavily relies on file_serving and softAP examples from the esp-idf
   - folders
 
 **Notes**
-Modem power saving mode seems to be not available when hosting an access point
+- modem power saving mode seems to be not available when hosting an access point
 
